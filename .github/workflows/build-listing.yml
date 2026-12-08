@@ -47,6 +47,10 @@ jobs:
             ~/.nuget/packages
           key: ${{ runner.os }}-${{ hashFiles('**/global.json', '**/*.csproj') }}
 
+      # The listing tool writes index.json into this folder but does not create it.
+      - name: Prepare Publish Directory
+        run: mkdir -p ${{ env.listPublishDirectory }}
+
       - name: Build Package Version Listing
         run: ${{ env.pathToCi }}/build.cmd BuildMultiPackageListing --root ${{ env.pathToCi }} --list-publish-directory $GITHUB_WORKSPACE/${{ env.listPublishDirectory }}
         env:
