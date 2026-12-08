@@ -10,7 +10,7 @@ https://puripuripurin.github.io/vpm/index.json
 
 | パッケージ | 内容 |
 |---|---|
-| [BallSim](https://github.com/PuriPuriPurin/BallSim)（`com.prprpurin.ballsim`） | UdonSharp で動く小さな玉の自前物理 |
+| [Precise Ball Physics](https://github.com/PuriPuriPurin/PreciseBallPhysics)（`com.prprpurin.preciseballphysics`、旧名 BallSim） | UdonSharp で動く玉の精密な自前物理 |
 
 ## 更新のしかた（作者向け）
 
