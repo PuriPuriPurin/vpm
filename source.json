@@ -1,0 +1,17 @@
+{
+  "name": "prprpurin VPM Listing",
+  "id": "com.prprpurin.vpm",
+  "url": "https://puripuripurin.github.io/vpm/index.json",
+  "author": {
+    "name": "prprpurin",
+    "url": "https://github.com/PuriPuriPurin"
+  },
+  "description": "prprpurin の VRChat ワールド向けパッケージ",
+  "infoLink": {
+    "url": "https://github.com/PuriPuriPurin/vpm",
+    "text": "View on GitHub"
+  },
+  "githubRepos": [
+    "PuriPuriPurin/BallSim"
+  ]
+}
